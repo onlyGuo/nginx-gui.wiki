@@ -1,1 +1,7 @@
-Welcome to the nginx-gui wiki!
+> 一期基本功能大体完善, 接下来是进行bug修复和细节雕磨, 后期完善权限控制, 欢迎大家进行场景测试和提交lssues.
+
+## lssues 规范
+> 系统:
+> Nginx版本: 
+> 操作步骤:
+> 异常信息或报文:
